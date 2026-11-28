@@ -1,0 +1,322 @@
+html *{
+	font-family: 'Roboto', sans-serif;
+}
+
+* {
+    margin: 0;
+}
+
+html, body{
+	height:100%;
+}
+
+body {
+	padding-top: 70px;
+	/*background-image:url("../bg.jpg");*/
+	background-color:#F1F1F1;
+	background-attachment: fixed;
+}
+
+#wrap{
+	min-height: 100%;
+	margin-bottom:2em;
+}
+
+#main{
+	overflow:auto;
+	padding-bottom: 70px; /* must be same height as the footer */
+}
+
+#div-panelintro{
+	margin-top:20px;
+	background-color:#f7f7f7;
+}
+#panel-intro{
+	font-size:0.8em;
+	color:#888;
+	padding:4px;
+}
+
+.div-headerpub{
+	margin-top:60px;
+}
+
+.main-title{
+	color:#FF4000;
+}
+
+#main-row{
+	margin-top:40px
+}
+
+/*************************************** Navbar ***************************************/
+
+.navbar {
+	min-height:40px!important;
+	border-bottom:solid 1px black;
+}
+
+.navbar-brand, .navbar-nav>li>a{
+	padding-top:10px!important;
+	padding-bottom:0px!important;
+	height:40px!important;
+}
+
+.navbar-second .navbar-nav>li>a{
+	padding-top:5px!important;
+	padding-bottom:0px!important;
+	height:30px!important;
+}
+
+.navbar-second.in {
+	max-height:200px!important;
+	overflow-y:scroll!important;
+	overflow-x:hidden!important;
+}
+
+.nav.navbar-nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+@media (min-width: 768px) {
+    .navbar-nav {
+        float: none;
+    }
+}
+
+
+.navbar-first {
+  background: #004365;
+  border-color: #19709e;
+}
+.navbar-first .navbar-brand {
+  color: #ffffff;
+}
+.navbar-first .navbar-brand:hover,
+.navbar-first .navbar-brand:focus {
+  color: #c5e3ff;
+}
+.navbar-first .navbar-text {
+  color: #ffffff;
+}
+.navbar-first .navbar-nav > li > a {
+  color: #ffffff;
+}
+.navbar-first .navbar-nav > li > a:hover,
+.navbar-first .navbar-nav > li > a:focus {
+  color: #c5e3ff;
+}
+.navbar-first .navbar-nav > .active > a,
+.navbar-first .navbar-nav > .active > a:hover,
+.navbar-first .navbar-nav > .active > a:focus {
+  color: #c5e3ff;
+  background-color: #19709e;
+}
+.navbar-first .navbar-nav > .open > a,
+.navbar-first .navbar-nav > .open > a:hover,
+.navbar-first .navbar-nav > .open > a:focus {
+  color: #c5e3ff;
+  background-color: #19709e;
+}
+.navbar-first .navbar-toggle {
+  border-color: #19709e;
+}
+.navbar-first .navbar-toggle:hover,
+.navbar-first .navbar-toggle:focus {
+  background-color: #19709e;
+}
+.navbar-first .navbar-toggle .icon-bar {
+  background-color: #ffffff;
+}
+.navbar-first .navbar-collapse,
+.navbar-first .navbar-form {
+  border-color: #ffffff;
+}
+.navbar-first .navbar-link {
+  color: #ffffff;
+}
+.navbar-first .navbar-link:hover {
+  color: #c5e3ff;
+}
+
+
+.navbar-second {
+  background: #002f46;
+  border-color: #19709e;
+}
+.navbar-second .navbar-text {
+  color: #4da0cd;
+}
+.navbar-second .navbar-nav > li > a {
+  color: #4da0cd;
+}
+.navbar-second .navbar-nav > li > a:hover,
+.navbar-second .navbar-nav > li > a:focus {
+  color: #ffffff;
+}
+.navbar-second .navbar-nav > li > .dropdown-menu {
+  background-color: #002f46;
+}
+.navbar-second .navbar-nav > li > .dropdown-menu > li > a {
+  color: #4da0cd;
+}
+.navbar-second .navbar-nav > li > .dropdown-menu > li > a:hover,
+.navbar-second .navbar-nav > li > .dropdown-menu > li > a:focus {
+  color: #ffffff;
+  background-color: #19709e;
+}
+.navbar-second .navbar-nav > li > .dropdown-menu > li > .divider {
+  background-color: #19709e;
+}
+.navbar-second .navbar-nav .open .dropdown-menu > .active > a,
+.navbar-second .navbar-nav .open .dropdown-menu > .active > a:hover,
+.navbar-second .navbar-nav .open .dropdown-menu > .active > a:focus {
+  color: #ffffff;
+  background-color: #19709e;
+}
+.navbar-second .navbar-nav > .active > a,
+.navbar-second .navbar-nav > .active > a:hover,
+.navbar-second .navbar-nav > .active > a:focus {
+  color: #ffffff;
+  background-color: #19709e;
+}
+.navbar-second .navbar-nav > .open > a,
+.navbar-second .navbar-nav > .open > a:hover,
+.navbar-second .navbar-nav > .open > a:focus {
+  color: #ffffff;
+  background-color: #19709e;
+}
+.navbar-second .navbar-toggle {
+  border-color: #19709e;
+}
+.navbar-second .navbar-toggle:hover,
+.navbar-second .navbar-toggle:focus {
+  background-color: #19709e;
+}
+.navbar-second .navbar-toggle .icon-bar {
+  background-color: #4da0cd;
+}
+.navbar-second .navbar-collapse,
+.navbar-second .navbar-form {
+  border-color: #4da0cd;
+}
+.navbar-second .navbar-link {
+  color: #4da0cd;
+}
+.navbar-second .navbar-link:hover {
+  color: #ffffff;
+}
+
+@media (max-width: 767px) {
+  .navbar-second .navbar-nav .open .dropdown-menu > li > a {
+    color: #4da0cd;
+  }
+  .navbar-second .navbar-nav .open .dropdown-menu > li > a:hover,
+  .navbar-second .navbar-nav .open .dropdown-menu > li > a:focus {
+    color: #ffffff;
+  }
+  .navbar-second .navbar-nav .open .dropdown-menu > .active > a,
+  .navbar-second .navbar-nav .open .dropdown-menu > .active > a:hover,
+  .navbar-second .navbar-nav .open .dropdown-menu > .active > a:focus {
+    color: #ffffff;
+    background-color: #19709e;
+  }
+  .navbar-second{
+	  padding-left:0px!important;
+  }
+}
+
+
+
+/*************************************** Table ***************************************/
+
+.table-bordered>tbody>tr>td, .table-bordered>tbody>tr>th, .table-bordered>tfoot>tr>td, .table-bordered>tfoot>tr>th, .table-bordered>thead>tr>td, .table-bordered>thead>tr>th{
+	border:1px solid #959595;
+}
+
+.table > tbody > tr > td{
+	text-align:center;
+}
+
+.table > tbody > tr > td {
+     vertical-align: middle;
+}
+
+.table > tbody > tr > td:nth-child(2){
+	width:200px;
+}
+
+.table > tbody > tr > td:nth-child(2){
+	padding:0px;
+}
+
+th{
+	cursor: pointer;
+}
+th:hover{
+	text-decoration: underline;
+}
+
+@media (min-width: 992px) {
+	#hr-sort, #li-sort{
+		display:none;
+	}
+}
+
+#tabledata{
+	margin-top:1em;
+}
+
+.tooltip.in{
+	opacity:1!important;
+}
+
+/*************************************** Table Responsive ***************************************/
+
+.span-genres{
+	color:#001056;
+	font-style:italic;
+	/*font-size:0.9em;*/
+	float:right
+}
+
+.span-date{
+	font-size:0.8em;
+	float:right
+}
+
+.span-noteP{
+	color:#CC0000;
+	/*margin-right:10px;*/
+}
+
+.span-noteL{
+	color:#777;
+}
+
+/*************************************** Footer ***************************************/
+
+.div-footerpub{
+	margin-top:40px;
+	margin-bottom:20px
+}
+
+.footer{
+	border-top:solid 2px black;
+	position: relative;
+	margin-top: -70; /* negative value of footer height */
+	height: 70;
+	clear:both;
+	padding-top:20px;
+	padding-bottom:20px;
+	color:white;
+	font-size: 0.9em;
+	letter-spacing:3px;
+	text-align: center;
+	background-color:#004365;
+}
+
+.footer-text{
+	color:white;
+}
